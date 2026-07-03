@@ -1,10 +1,10 @@
 cv:
   name: Zhengqi Sun
-  label: Undergraduate Researcher · Machine Learning & LLMs
+  label: Undergraduate Researcher · World Models & Embodied AI
   email: sunzhengqi2024@stu.pku.edu.cn
   location: Beijing, China
   image: ""
-  summary: Undergraduate researcher at the Department of Information Management, Peking University. Primary interests in world models and embodied intelligence, with further work on large language models and synthetic data.
+  summary: Undergraduate researcher at Peking University, working in the Embodied and Generative Intelligence Lab (Prof. Hao Tang). Primary interests in generative world models, World-Action Models (WAM), and embodied intelligence, with earlier work on LLMs, synthetic data, and graph learning.
 
   social_networks:
     - network: GitHub
@@ -18,7 +18,7 @@ cv:
         area: Information Management
         studyType: B.S. (2023 entry)
         start_date: 2023
-        end_date: # expected
+        end_date: 2027 (expected)
         highlights:
           - "Double degree in General Artificial Intelligence (Yuanpei College)."
 
@@ -27,7 +27,7 @@ cv:
         position: LLM Post-Training Algorithm Intern
         location: Beijing, China
         start_date: 2026-06-01
-        end_date:
+        end_date: present
         highlights:
           - "Research and engineering on post-training algorithms for large language models."
 
@@ -35,9 +35,10 @@ cv:
         position: Research Assistant
         location: School of Computer Science, Peking University
         start_date: 2026-02-01
-        end_date:
+        end_date: present
         highlights:
-          - "Research on world models and World-Action Models (WAM); manuscript in preparation."
+          - "Physically consistent, multi-view generative world models for interactive environments — an industry collaboration with YAHAHA (ongoing)."
+          - "Efficient and trustworthy World-Action Models (WAM); manuscript in submission."
 
       - company: "Prof. Yiwen Sun's Group"
         position: Research Assistant
@@ -60,7 +61,7 @@ cv:
         position: Research Assistant
         location: Department of Information Management, Peking University
         start_date: 2024-12-01
-        end_date:
+        end_date: present
         highlights:
           - "Network-aware financial distress prediction via heterogeneous temporal graph neural networks (ITQM 2026, first author)."
 
@@ -100,7 +101,7 @@ cv:
     Research Interests:
       - name: Machine Learning
         icon: fa-solid fa-tag
-        keywords: "World Models, Embodied Intelligence, Autonomous Driving, Large Language Models, Synthetic Data, Information Theory, Graph Neural Networks"
+        keywords: "Generative World Models, World-Action Models, Embodied Intelligence, Autonomous Driving, Large Language Models, Synthetic Data, Graph Neural Networks"
 
     Languages:
       - name: Chinese

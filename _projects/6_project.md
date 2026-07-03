@@ -1,7 +1,7 @@
 ---
 layout: page
-title: Multi-View Embodied Agent
-description: Multi-view perception and agent workflows for embodied decision making (ongoing).
+title: Multi-View World Models
+description: Physically consistent, multi-view generative world models for interactive environments (ongoing).
 img:
 importance: 4
 category: research
@@ -9,6 +9,6 @@ category: research
 
 <span class="badge font-weight-bold danger-color-dark text-uppercase align-middle">Ongoing research</span>
 
-An ongoing project on **multi-view perception** for embodied agents — integrating observations from multiple viewpoints with structured agent workflows for spatial understanding and decision making in 3D environments.
+An ongoing project on **physically consistent, multi-view world generation** — action-conditioned generative world models that render coherent, interactive environments across multiple viewpoints, so that multiple egocentric views remain consistent with one shared underlying world state while respecting physical dynamics. An industry collaboration with [YAHAHA](https://yahaha.com/).
 
 *A fuller description will be added as the project develops.*

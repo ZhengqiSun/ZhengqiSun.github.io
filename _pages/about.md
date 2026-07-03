@@ -26,7 +26,7 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I am **Zhengqi Sun (孙政奇)**, an undergraduate (class of 2023) at the [Department of Information Management](https://www.im.pku.edu.cn/), [Peking University](https://www.pku.edu.cn/), pursuing a double degree in **General Artificial Intelligence** at [Yuanpei College](https://yuanpei.pku.edu.cn/). I work on generative world models and embodied intelligence in the **Embodied and Generative Intelligence Lab** led by [Prof. Hao Tang](https://ha0tang.github.io/) (School of Computer Science), where I do my main research.
+I am **Zhengqi Sun (孙政奇)**, an undergraduate (class of 2023) at the [Department of Information Management](https://www.im.pku.edu.cn/), [Peking University](https://www.pku.edu.cn/), pursuing a double degree in **General Artificial Intelligence** at [Yuanpei College](https://yuanpei.pku.edu.cn/). I work on generative world models and embodied intelligence in the **Embodied and Generative Intelligence Lab** led by [Prof. Hao Tang](https://ha0tang.github.io/) (School of Computer Science), where I do my main research. I am also an LLM post-training algorithm intern at [ModelBest (面壁智能)](https://modelbest.cn/).
 
 My primary research interests are **generative world models**, **World-Action Models (WAM)**, and **embodied intelligence** — building generative models that imagine coherent, controllable worlds, coupling them with action for efficient and trustworthy prediction, and grounding them in agents that act safely in the physical world. Concretely, my work spans:
 

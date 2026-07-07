@@ -37,7 +37,8 @@ cv:
         start_date: 2026-02-01
         end_date: present
         highlights:
-          - "Physically consistent, multi-view generative world models for interactive environments — an industry collaboration with YAHAHA (ongoing)."
+          - "Physics-aware test-time scaling for video generation via motion-decomposed rewards; state-of-the-art on the Physics-IQ benchmark (submitted to NeurIPS)."
+          - "Extending this into physically consistent, multi-view generative world models for interactive environments — an industry collaboration with YAHAHA (ongoing)."
           - "Efficient and trustworthy World-Action Models (WAM); manuscript in submission."
 
       - company: "Prof. Yiwen Sun's Group"
@@ -66,6 +67,13 @@ cv:
           - "Network-aware financial distress prediction via heterogeneous temporal graph neural networks (ITQM 2026, first author)."
 
     Publications:
+      - title: Physics-Aware Test-Time Scaling for Video Generation via Motion-Decomposed Rewards
+        authors:
+          - Zhengqi Sun
+        publisher: Submitted to NeurIPS 2026 (under review)
+        releaseDate: 2026
+        summary: A test-time scaling method that decomposes motion into reward signals to steer video generation toward physically plausible outputs; achieves state-of-the-art results on the Physics-IQ benchmark.
+
       - title: "Reason-Imagine-Act: Closed-Loop LLM Decision Making with World Models for Autonomous Driving"
         authors:
           - Zhengqi Sun

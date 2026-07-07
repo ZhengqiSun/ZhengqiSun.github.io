@@ -30,7 +30,7 @@ I am **Zhengqi Sun (孙政奇)**, an undergraduate (class of 2023) at the [Depar
 
 My primary research interests are **generative world models**, **World-Action Models (WAM)**, and **embodied intelligence** — building generative models that imagine coherent, controllable worlds, coupling them with action for efficient and trustworthy prediction, and grounding them in agents that act safely in the physical world. Concretely, my work spans:
 
-- **Generative world models** — my current focus: **physically consistent, multi-view world generation** — action-conditioned generative models that render coherent, interactive environments across multiple viewpoints while respecting physical dynamics; an industry collaboration with [YAHAHA](https://yahaha.com/) (ongoing).
+- **Generative world models** — physically consistent video generation via motion-decomposed reward test-time scaling, achieving state-of-the-art results on the Physics-IQ benchmark (submitted to NeurIPS); my current focus is extending this into **physically consistent, multi-view world generation** — action-conditioned generative models that render coherent, interactive environments across multiple viewpoints while respecting physical dynamics; an industry collaboration with [YAHAHA](https://yahaha.com/) (ongoing).
 - **World-Action Models (WAM)** — efficient and trustworthy world-action models that couple world prediction with action (in submission).
 - **Embodied intelligence** — coupling reasoning with world models for safe, closed-loop decision making in embodied settings such as autonomous driving. See our ITSC 2026 oral paper, *Reason–Imagine–Act*.
 

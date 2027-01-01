@@ -1,0 +1,6 @@
+- [Will AI Replace Quantitative Researchers? A Game-Theoretic Analysis]({{ '/assets/pdf/ai-quantitative-researchers.pdf' | relative_url }})
+- [PVI-DPO: Perceptual Video Inpainting via Informative-Safe Preference Mining and Region-Aware Direct Preference Optimization](https://jiahuang-ai.github.io/PVI-DPO/)
+- [An Information-Theoretic Criterion for Efficient Data Synthesis](https://proceedings.mlr.press/v306/li26fp.html)
+- [Credit Risk Contagion Prediction via Hierarchical Attention on Dynamic Heterogeneous Corporate Networks](https://github.com/ZhengqiSun/entity-association-credit-risk)
+- [Reason–Imagine–Act: Closed-Loop LLM Decision Making with World Models for Autonomous Driving](https://arxiv.org/abs/2605.24004)
+- [Risk-Aware Prompting for LLM Autonomous Driving: TTC-Triggered Safety Override with Trajectory Forecasting](https://github.com/pku-smart-city/source_code/tree/main/RAP)

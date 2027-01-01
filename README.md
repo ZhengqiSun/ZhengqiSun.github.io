@@ -1,10 +1,6 @@
-# Zhengqi Sun
+# [Zhengqi Sun](https://zhengqisun.github.io/)
 
-This repository hosts my academic homepage:
-
-https://zhengqisun.github.io/
-
-I am an undergraduate researcher at Peking University working on generative world models, World-Action Models, and embodied intelligence. The site includes my research interests, selected publications, projects, CV, and contact information.
+Peking University · AI · Quantitative Research
 
 ## Site
 
@@ -12,12 +8,11 @@ The website is built with [Jekyll](https://jekyllrb.com/) and the [al-folio](htt
 
 ## Main Sections
 
-- About: research overview and current focus.
-- Publications: selected papers and preprints.
-- Projects: research projects and code.
-- CV: education, experience, publications, and contact information.
-- Repositories: selected public GitHub repositories.
+- About and research interests.
+- Selected papers and preprints.
+- Research projects and code.
+- Selected public GitHub repositories.
 
 ## Contact
 
-Email: sunzhengqi2024@stu.pku.edu.cn
+sunzhengqi2024@stu.pku.edu.cn
